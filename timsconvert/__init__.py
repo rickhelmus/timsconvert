@@ -19,18 +19,6 @@ import pandas as pd
 from psims.mzml import MzMLWriter
 from pyimzml.ImzMLWriter import ImzMLWriter
 
-from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
-                            QMetaObject, QObject, QPoint, QRect,
-                            QSize, QTime, QUrl, Qt, QTimer)
-from PySide6.QtGui import (QBrush, QColor, QConicalGradient, QCursor,
-                           QFont, QFontDatabase, QGradient, QIcon,
-                           QImage, QKeySequence, QLinearGradient, QPainter,
-                           QPalette, QPixmap, QRadialGradient, QTransform)
-from PySide6.QtWidgets import (QApplication, QCheckBox, QLabel, QLineEdit,
-                               QListView, QMainWindow, QPushButton, QRadioButton,
-                               QSizePolicy, QSpinBox, QWidget, QButtonGroup, QTableWidget, QHeaderView,
-                               QProgressBar, QTableWidgetItem, QAbstractItemView)
-
 from pyBaf2Sql.classes import BafData, BafSpectrum
 from pyBaf2Sql.init_baf2sql import init_baf2sql_api
 from pyTDFSDK.init_tdf_sdk import init_tdf_sdk_api
@@ -46,5 +34,4 @@ from timsconvert.convert import *
 from timsconvert.data_input import *
 from timsconvert.parse import *
 from timsconvert.timestamp import *
-from timsconvert.timsconvert_gui_template import *
 from timsconvert.write import *
